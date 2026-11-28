@@ -1,0 +1,7 @@
+services:
+  bolobill:
+    build: .
+    container_name: bolobill
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
